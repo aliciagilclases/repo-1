@@ -1,4 +1,4 @@
-nombre = "Roberto" 
-apellido = "Serrano"
+def saludar(nombre): 
+  return f"Hola {nombre}"
 
-print(nombre+" "+apellido)
+print(saludar("Alberto"))
